@@ -80,9 +80,9 @@ export default function Footer() {
                 <div className="flex items-start space-x-3">
                   <MapPin className="h-5 w-5 text-teal-400 mt-0.5" />
                   <span className="text-slate-300">
-                    123 Avenue de l'Innovation
+                    17 Avenue Kwango
                     <br />
-                    75001 Paris, France
+                    Kinshasa, lemba righini
                   </span>
                 </div>
               </div>
